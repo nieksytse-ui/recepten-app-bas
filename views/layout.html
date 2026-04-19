@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{title}} – Recepten App</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://unpkg.com/htmx.org@2.0.4"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/" class="logo" hx-get="/recipes" hx-target="#main" hx-push-url="/recipes">🍳 Recepten</a>
+      <ul>
+        <li><a href="/recipes" hx-get="/recipes" hx-target="#main" hx-push-url="true">Recepten</a></li>
+        <li><a href="/menus" hx-get="/menus" hx-target="#main" hx-push-url="true">Menu's</a></li>
+      </ul>
+      <div class="nav-user">{{user_nav}}</div>
+    </nav>
+  </header>
+
+  <main id="main">
+    {{body}}
+  </main>
+
+  <footer>
+    <p>Recepten App &copy; 2026</p>
+  </footer>
+</body>
+</html>
